@@ -1,0 +1,33 @@
+{
+  "name": "@router-kit/cli",
+  "author": {
+    "name": "Mohammed Ben Cheikh",
+    "email": "mohammed.bencheikh.dev@gmail.com",
+    "url": "https://mohammedbencheikh.com/"
+  },
+  "version": "0.0.0",
+  "description": "A small React routing provider library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "react",
+    "route",
+    "provider",
+    "kit",
+    "routing",
+    "route-provider",
+    "route-kit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mohammed-Ben-Cheikh/router-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mohammed-Ben-Cheikh/router-kit/issues"
+  },
+  "homepage": "https://github.com/Mohammed-Ben-Cheikh/router-kit#readme",
+  "license": "MIT"
+}
